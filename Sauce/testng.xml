@@ -1,0 +1,14 @@
+
+<suite name="SauceDemoSuite" parallel="tests" thread-count="2">
+  <test name="Test_1">
+    <classes>
+      <class name="tests_package.Test_1"/>
+    </classes>
+  </test>
+
+  <test name="Test_2">
+    <classes>
+      <class name="tests_package.Test_2"/>
+    </classes>
+  </test>
+</suite>
